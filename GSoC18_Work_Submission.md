@@ -17,6 +17,11 @@ ViSP is already packaged for iOS. Community is asking a version for Android. The
 + [Building ViSP Android SDK](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-create-android-sdk.html) - This tutorial will guide you to create the Android SDK(and engine apks) which is used to create Android apps supporting ViSP functionalities. The SDK is compatible with all major Android architectures(`x86`, `x86_64`, `armeabi-v7a`, and `arm64-v8a`)
 + [First Android App with ViSP](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-android-getting-started.html) - This tutorial will guide you to create a sample Android app for realtime AprilTag Detection.
 
+# Room for further improvement
++ Unit Testing - `visp_java` module and `android` platform are missing CI tests. We need to include pure tests(Java only) and android specific tests for different modules, and host platforms.
++ Implementing more samples - I see room for more android apps and Eclipse projects, demonstrating groups of ViSP modules, to cater a versatile audience.
++ Speed Optimization - Although its not included in my proposal, yet I believe that the project won't be worth a shot if tag detection and image manipulation isn't fast enough. Given the limited resources on Android devices, developing and improving the algorithms is worth the effort.
+
 # Acknowledgements
 I would like to thank my mentors
 + Fabien Spindler (@fspindle)
