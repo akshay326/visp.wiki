@@ -6,3 +6,7 @@ ViSP is already packaged for iOS. Community is asking a version for Android. The
 + Create the set of tools and scripts to build ViSP for Android from source code (CMake toolchain file, python script to build the SDK...)
 + Adapt existing ViSP source code to be as much as possible compatible with Android
 + Basic set of tutorials: How to build ViSP Android SDK from source code? How to generate the `visp_java` on desktops? Simple `vpApriltag` detection demo on Android phones
+
+![Work Submission Summary](https://drive.google.com/a/itbhu.ac.in/uc?authuser=0&id=1FuvB-PFUHeI1cmR8aU9TSnvBgpZXdbFJ&export=download)
+  
+[Click here](https://github.com/lagadic/visp/commits?author=AKS1996) for a complete list of commits.
