@@ -11,6 +11,21 @@ ViSP is already packaged for iOS. Community is asking a version for Android. The
   
 [Click here](https://github.com/lagadic/visp/commits?author=AKS1996) for a complete list of commits.
 
+# Summary of the final work product
+I created a whole new repository named [GSoC-Prep](https://github.com/AKS1996/GSOC-Prep) for fiddling with ViSP project and to learn Java and basics of Android NDK during the first part of GSoC.
+
+The majority of the work are contained in these pull-requests:
++ #307 Porting ViSP to android
++ #323 Building visp_java module 
++ #392 Creating a GUI module
++ #394 Wrapping imgproc module 
++ #396 Wrap detection module 
++ #404 Build Android SDK 
+
+There are many other smaller PR's. You can get the complete [list here](https://github.com/lagadic/visp/pulls?q=is%3Apr+author%3AAKS1996+is%3Aclosed).
+
+Alongside the project, I wrote a few blogs. They can be found [here](http://www.imakshay.com/markdown/?id=posts/GSoC%20first%20few%20Weeks.md), [here](http://www.imakshay.com/markdown/?id=posts/Getting%20Started%20with%20GSoC.md) and [here](http://www.imakshay.com/markdown/?id=posts/GSoC%20Week%203.md).
+
 # Tutorials
 + [Building Java Module](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-java.html) - This tutorial will guide you to build `visp_java` module and allied libraries that may be used on standalone desktops(running Linux, Mac or Windows).
 + [First Java Application](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-java-started.html) - This tutorial will guide you to create a sample ViSP Java application, as an Eclipse project, demonstrating basic ViSP methods and simple Java AWT GUI.
