@@ -10,3 +10,9 @@ ViSP is already packaged for iOS. Community is asking a version for Android. The
 ![Work Submission Summary](https://drive.google.com/a/itbhu.ac.in/uc?authuser=0&id=1FuvB-PFUHeI1cmR8aU9TSnvBgpZXdbFJ&export=download)
   
 [Click here](https://github.com/lagadic/visp/commits?author=AKS1996) for a complete list of commits.
+
+# Tutorials
++ [Building Java Module](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-java.html) - This tutorial will guide you to build `visp_java` module and allied libraries that may be used on standalone desktops(running Linux, Mac or Windows).
++ [First Java Application](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-java-started.html) - This tutorial will guide you to create a sample ViSP Java application, as an Eclipse project, demonstrating basic ViSP methods and simple Java AWT GUI.
++ [Building ViSP Android SDK](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-create-android-sdk.html) - This tutorial will guide you to create the Android SDK(and engine apks) which is used to create Android apps supporting ViSP functionalities. The SDK is compatible with all major Android architectures(`x86`, `x86_64`, `armeabi-v7a`, and `arm64-v8a`)
++ [First Android App with ViSP](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-android-getting-started.html) - This tutorial will guide you to create a sample Android app for realtime AprilTag Detection.
