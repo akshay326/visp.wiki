@@ -1,6 +1,9 @@
 # Whats ViSP?
 ViSP standing for Visual Servoing Platform is a modular cross platform library that allows prototyping and developing applications using visual tracking and visual servoing technics at the heart of the researches done by Inria [Lagadic](http://team.inria.fr/lagadic) team. ViSP is able to compute control laws that can be applied to robotic systems. It provides a set of visual features that can be tracked using real time image processing or computer vision algorithms. ViSP provides also simulation capabilities. ViSP can be useful in robotics, computer vision, augmented reality and computer animation. Our [YouTube channel](https://www.youtube.com/user/VispTeam) gives an overview of the applications that could be tackled.
 
+# About Me
+Hi, I'm Akshay Sharma, junior undergraduate at Dept. of Mathematical Sciences, Indian Institute of Technology (B.H.U.) Varanasi. I'm primarily interested in developing Apps (mostly Android) with AR features, for which I used OpenCV. But the hefty app sizes and erroneous NDK code made me switch to ViSP - its open sourced, lightweight and has many inbuilt tracking and detection features. You can find my project [proposal here](https://github.com/AKS1996/GSOC-Prep/blob/master/Proposal/Proposal.pdf).
+
 # About the GSoC Project
 ViSP is already packaged for iOS. Community is asking a version for Android. The objective of this project is to propose to the community a SDK for Android and a set of tutorials for beginners. **Expected results:**
 + Create the set of tools and scripts to build ViSP for Android from source code (CMake toolchain file, python script to build the SDK...)
